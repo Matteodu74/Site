@@ -627,13 +627,13 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 48px;
+  gap: 28px;
   flex-wrap: wrap;
 }
 
 .partner-logo {
-  width: 160px;
-  height: 90px;
+  width: 165px;
+  height: 92px;
   border-radius: var(--radius-sm);
   background: var(--white);
   display: flex;
@@ -641,7 +641,7 @@ img {
   justify-content: center;
   transition: var(--transition);
   box-shadow: var(--shadow-card);
-  padding: 16px;
+  padding: 10px;
 }
 
 .partner-logo:hover {
@@ -999,11 +999,12 @@ img {
   }
 
   .partners-grid {
-    gap: 24px;
+    gap: 16px;
   }
 
   .partner-logo {
-    width: 64px;
-    height: 64px;
+    width: 130px;
+    height: 76px;
+    padding: 8px;
   }
 }
