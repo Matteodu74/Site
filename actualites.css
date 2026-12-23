@@ -948,3 +948,48 @@
         padding-left: 20px;
     }
 }
+
+/* ============================================================
+   BILAN TÉLÉTHON
+   ============================================================ */
+.bilan-photo-figure {
+    margin: 0;
+}
+
+.bilan-photo-caption {
+    margin-top: 12px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    font-style: italic;
+    color: var(--text-muted, #5a6278);
+    text-align: center;
+}
+
+.bilan-total-box {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: linear-gradient(135deg, rgba(230, 0, 126, 0.08) 0%, rgba(255, 213, 0, 0.16) 100%);
+    border: 2px solid #e6007e;
+    border-radius: var(--radius, 12px);
+    padding: 14px 24px;
+    margin: 8px 0 22px;
+}
+
+.bilan-total-amount {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #e6007e;
+    line-height: 1;
+}
+
+.bilan-total-label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-dark, #1a1a2e);
+}
+
+.actu-card-img--telethon img {
+    object-position: center 25%;
+}

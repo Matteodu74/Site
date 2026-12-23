@@ -228,6 +228,90 @@
 }
 
 /* ============================================================
+   COURS COLLECTIFS & LEÇONS INDIVIDUELLES
+   ============================================================ */
+.cours-formules-section {
+    padding: 0 0 64px;
+    background: var(--white);
+}
+
+.cours-formules-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 28px;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+.cours-formule-card {
+    background: var(--off-white);
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid var(--royal-blue);
+    border-radius: var(--radius);
+    padding: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.cours-formule-card--indiv {
+    border-top-color: var(--golden-yellow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cours-formule-card h3 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--royal-blue);
+    margin-bottom: 14px;
+    letter-spacing: -0.01em;
+}
+
+.cours-formule-card--indiv h3 {
+    color: var(--text-dark);
+}
+
+.cours-formule-card p {
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+.cours-formule-card p:last-child {
+    margin-bottom: 0;
+}
+
+.cours-cycles-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cours-cycles-list li {
+    background: var(--white);
+    border-left: 3px solid var(--golden-yellow);
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    color: var(--text-dark);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+}
+
+.cours-cycles-list li strong {
+    color: var(--royal-blue);
+}
+
+.cours-demi-cycle {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+/* ============================================================
    CTA BANNER — Golden
    ============================================================ */
 .cours-cta-banner {
@@ -485,6 +569,10 @@
         flex-direction: column;
         text-align: center;
         padding: 36px 28px;
+    }
+
+    .cours-formules-grid {
+        grid-template-columns: 1fr;
     }
 }
 
